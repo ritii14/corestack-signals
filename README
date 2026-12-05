@@ -175,5 +175,3 @@ Generates the AEZ MWS sample tailored for livestock-related stressors.
 | `wildlife` | — | Not Ready |
 
 Stressors marked as **Not Ready** are included in `SIGNAL_NOT_READY` and are skipped during Phase 2 augmentation.
-
----
