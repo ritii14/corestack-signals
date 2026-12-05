@@ -1,0 +1,2517 @@
+{
+  "agriculture": {
+    "groundwater": {
+      "positive": [
+        {
+          "state": "Maharashtra",
+          "district": "Palghar",
+          "block_name": "jawhar",
+          "uid": "25_19554"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_88530"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_86206"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_85222"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_116124"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Maharashtra",
+          "district": "Yavatmal",
+          "block_name": "ghatanji",
+          "uid": "4_102533"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Hingoli",
+          "block_name": "kalamnuri",
+          "uid": "4_110551"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Beed",
+          "block_name": "ashti",
+          "uid": "18_70995"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Ahmadnagar",
+          "block_name": "parner",
+          "uid": "18_109626"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_130250"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Tuticorin",
+          "block_name": "vilattikulam",
+          "uid": "2_15086"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "district": "Chitrakoot",
+          "block_name": "mau",
+          "uid": "12_151409"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Virudhunagar",
+          "block_name": "aruppukkottai",
+          "uid": "2_14342"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Ranchi",
+          "block_name": "bero",
+          "uid": "7_5618"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "girwa",
+          "uid": "23_17585"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_35924"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_135895"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Jabalpur",
+          "block_name": "sihora",
+          "uid": "15_33653"
+        },
+        {
+          "state": "Andhra Pradesh",
+          "district": "Vizianagaram",
+          "block_name": "kurupam",
+          "uid": "22_26173"
+        },
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_6019"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_108167"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Chhatarpur",
+          "block_name": "bijawar",
+          "uid": "12_168639"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_107354"
+        },
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_32886"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_127941"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_133116"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        }
+      ]
+    },
+    "drought": {
+      "positive": [
+        {
+          "state": "Maharashtra",
+          "district": "Yavatmal",
+          "block_name": "ghatanji",
+          "uid": "4_102533"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Hingoli",
+          "block_name": "kalamnuri",
+          "uid": "4_110551"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Beed",
+          "block_name": "ashti",
+          "uid": "18_70995"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Ahmadnagar",
+          "block_name": "parner",
+          "uid": "18_109626"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_130250"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Tuticorin",
+          "block_name": "vilattikulam",
+          "uid": "2_15086"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Maharashtra",
+          "district": "Palghar",
+          "block_name": "jawhar",
+          "uid": "25_19554"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "district": "Chitrakoot",
+          "block_name": "mau",
+          "uid": "12_151409"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Virudhunagar",
+          "block_name": "aruppukkottai",
+          "uid": "2_14342"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Ranchi",
+          "block_name": "bero",
+          "uid": "7_5618"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "girwa",
+          "uid": "23_17585"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_35924"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_135895"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Jabalpur",
+          "block_name": "sihora",
+          "uid": "15_33653"
+        },
+        {
+          "state": "Andhra Pradesh",
+          "district": "Vizianagaram",
+          "block_name": "kurupam",
+          "uid": "22_26173"
+        },
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_6019"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_108167"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Chhatarpur",
+          "block_name": "bijawar",
+          "uid": "12_168639"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_107354"
+        },
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_32886"
+        }
+      ]
+    },
+    "rainfed_risk": {
+      "positive": [
+        {
+          "state": "Uttar Pradesh",
+          "district": "Chitrakoot",
+          "block_name": "mau",
+          "uid": "12_151409"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Tuticorin",
+          "block_name": "vilattikulam",
+          "uid": "2_15086"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Virudhunagar",
+          "block_name": "aruppukkottai",
+          "uid": "2_14342"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Ranchi",
+          "block_name": "bero",
+          "uid": "7_5618"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "girwa",
+          "uid": "23_17585"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Maharashtra",
+          "district": "Palghar",
+          "block_name": "jawhar",
+          "uid": "25_19554"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Yavatmal",
+          "block_name": "ghatanji",
+          "uid": "4_102533"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Hingoli",
+          "block_name": "kalamnuri",
+          "uid": "4_110551"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Beed",
+          "block_name": "ashti",
+          "uid": "18_70995"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Ahmadnagar",
+          "block_name": "parner",
+          "uid": "18_109626"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_130250"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_35924"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_135895"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Jabalpur",
+          "block_name": "sihora",
+          "uid": "15_33653"
+        },
+        {
+          "state": "Andhra Pradesh",
+          "district": "Vizianagaram",
+          "block_name": "kurupam",
+          "uid": "22_26173"
+        },
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_6019"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_108167"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Chhatarpur",
+          "block_name": "bijawar",
+          "uid": "12_168639"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_107354"
+        },
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_32886"
+        }
+      ]
+    },
+    "irrigation": {
+      "positive": [
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "district": "Chitrakoot",
+          "block_name": "mau",
+          "uid": "12_151409"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_35924"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_135895"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Jabalpur",
+          "block_name": "sihora",
+          "uid": "15_33653"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Maharashtra",
+          "district": "Palghar",
+          "block_name": "jawhar",
+          "uid": "25_19554"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Yavatmal",
+          "block_name": "ghatanji",
+          "uid": "4_102533"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Hingoli",
+          "block_name": "kalamnuri",
+          "uid": "4_110551"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Beed",
+          "block_name": "ashti",
+          "uid": "18_70995"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Ahmadnagar",
+          "block_name": "parner",
+          "uid": "18_109626"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_130250"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Tuticorin",
+          "block_name": "vilattikulam",
+          "uid": "2_15086"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Virudhunagar",
+          "block_name": "aruppukkottai",
+          "uid": "2_14342"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Ranchi",
+          "block_name": "bero",
+          "uid": "7_5618"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "girwa",
+          "uid": "23_17585"
+        },
+        {
+          "state": "Andhra Pradesh",
+          "district": "Vizianagaram",
+          "block_name": "kurupam",
+          "uid": "22_26173"
+        },
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_6019"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_108167"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Chhatarpur",
+          "block_name": "bijawar",
+          "uid": "12_168639"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_107354"
+        },
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_32886"
+        }
+      ]
+    },
+    "low_yield": {
+      "positive": [
+        {
+          "state": "Andhra Pradesh",
+          "district": "Vizianagaram",
+          "block_name": "kurupam",
+          "uid": "22_26173"
+        },
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_6019"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_108167"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Chhatarpur",
+          "block_name": "bijawar",
+          "uid": "12_168639"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_107354"
+        },
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_32886"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Maharashtra",
+          "district": "Palghar",
+          "block_name": "jawhar",
+          "uid": "25_19554"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Yavatmal",
+          "block_name": "ghatanji",
+          "uid": "4_102533"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Hingoli",
+          "block_name": "kalamnuri",
+          "uid": "4_110551"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Beed",
+          "block_name": "ashti",
+          "uid": "18_70995"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Ahmadnagar",
+          "block_name": "parner",
+          "uid": "18_109626"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_130250"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Tuticorin",
+          "block_name": "vilattikulam",
+          "uid": "2_15086"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "district": "Chitrakoot",
+          "block_name": "mau",
+          "uid": "12_151409"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Virudhunagar",
+          "block_name": "aruppukkottai",
+          "uid": "2_14342"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Ranchi",
+          "block_name": "bero",
+          "uid": "7_5618"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "girwa",
+          "uid": "23_17585"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_35924"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_135895"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Jabalpur",
+          "block_name": "sihora",
+          "uid": "15_33653"
+        }
+      ]
+    },
+    "soil_degradation": {
+      "positive": [
+        {
+          "state": "Andhra Pradesh",
+          "district": "Vizianagaram",
+          "block_name": "kurupam",
+          "uid": "22_26173"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_135895"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_108167"
+        },
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_6019"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Ranchi",
+          "block_name": "bero",
+          "uid": "7_5618"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Maharashtra",
+          "district": "Palghar",
+          "block_name": "jawhar",
+          "uid": "25_19554"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Yavatmal",
+          "block_name": "ghatanji",
+          "uid": "4_102533"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Hingoli",
+          "block_name": "kalamnuri",
+          "uid": "4_110551"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Beed",
+          "block_name": "ashti",
+          "uid": "18_70995"
+        },
+        {
+          "state": "Maharashtra",
+          "district": "Ahmadnagar",
+          "block_name": "parner",
+          "uid": "18_109626"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_130250"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Tuticorin",
+          "block_name": "vilattikulam",
+          "uid": "2_15086"
+        },
+        {
+          "state": "Uttar Pradesh",
+          "district": "Chitrakoot",
+          "block_name": "mau",
+          "uid": "12_151409"
+        },
+        {
+          "state": "Tamil Nadu",
+          "district": "Virudhunagar",
+          "block_name": "aruppukkottai",
+          "uid": "2_14342"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "girwa",
+          "uid": "23_17585"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_35924"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Jabalpur",
+          "block_name": "sihora",
+          "uid": "15_33653"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Chhatarpur",
+          "block_name": "bijawar",
+          "uid": "12_168639"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_107354"
+        },
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_32886"
+        }
+      ]
+    }
+  },
+  "ntfp": {
+    "wildlife": {
+      "positive": [],
+      "negative": [
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_15108"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "niwas",
+          "uid": "15_32041"
+        },
+        {
+          "state": "Odisha",
+          "district": "Koraput",
+          "block_name": "nandapur",
+          "uid": "4_71265"
+        },
+        {
+          "state": "Odisha",
+          "district": "Baragarh",
+          "block_name": "pikmal",
+          "uid": "5_60634"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "gogunda",
+          "uid": "9_68"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Gumla",
+          "block_name": "chainpur",
+          "uid": "7_1281"
+        },
+        {
+          "state": "Odisha",
+          "district": "Keonjhar",
+          "block_name": "keonjhar",
+          "uid": "7_25388"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Chhatisgarh",
+          "district": "Baloda bazar",
+          "block_name": "kasdol",
+          "uid": "5_46804"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Kolar",
+          "block_name": "mulbagal",
+          "uid": "2_31875"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_30595"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_31603"
+        }
+      ]
+    },
+    "forest_degradation": {
+      "positive": [
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_15108"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "niwas",
+          "uid": "15_32041"
+        },
+        {
+          "state": "Odisha",
+          "district": "Koraput",
+          "block_name": "nandapur",
+          "uid": "4_71265"
+        },
+        {
+          "state": "Odisha",
+          "district": "Baragarh",
+          "block_name": "pikmal",
+          "uid": "5_60634"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "gogunda",
+          "uid": "9_68"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Gumla",
+          "block_name": "chainpur",
+          "uid": "7_1281"
+        },
+        {
+          "state": "Odisha",
+          "district": "Keonjhar",
+          "block_name": "keonjhar",
+          "uid": "7_25388"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Chhatisgarh",
+          "district": "Baloda bazar",
+          "block_name": "kasdol",
+          "uid": "5_46804"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Kolar",
+          "block_name": "mulbagal",
+          "uid": "2_31875"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_30595"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_31603"
+        }
+      ]
+    },
+    "encroachment": {
+      "positive": [
+        {
+          "state": "Chhatisgarh",
+          "district": "Baloda bazar",
+          "block_name": "kasdol",
+          "uid": "5_46804"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "gogunda",
+          "uid": "9_68"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Kolar",
+          "block_name": "mulbagal",
+          "uid": "2_31875"
+        },
+        {
+          "state": "Odisha",
+          "district": "Keonjhar",
+          "block_name": "keonjhar",
+          "uid": "7_25388"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_30595"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_31603"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_15108"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "niwas",
+          "uid": "15_32041"
+        },
+        {
+          "state": "Odisha",
+          "district": "Koraput",
+          "block_name": "nandapur",
+          "uid": "4_71265"
+        },
+        {
+          "state": "Odisha",
+          "district": "Baragarh",
+          "block_name": "pikmal",
+          "uid": "5_60634"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Gumla",
+          "block_name": "chainpur",
+          "uid": "7_1281"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        }
+      ]
+    },
+    "forest_fire": {
+      "positive": [
+        {
+          "state": "Jharkhand",
+          "district": "Gumla",
+          "block_name": "chainpur",
+          "uid": "7_1281"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_15108"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "niwas",
+          "uid": "15_32041"
+        },
+        {
+          "state": "Odisha",
+          "district": "Koraput",
+          "block_name": "nandapur",
+          "uid": "4_71265"
+        },
+        {
+          "state": "Odisha",
+          "district": "Baragarh",
+          "block_name": "pikmal",
+          "uid": "5_60634"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "gogunda",
+          "uid": "9_68"
+        },
+        {
+          "state": "Odisha",
+          "district": "Keonjhar",
+          "block_name": "keonjhar",
+          "uid": "7_25388"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Chhatisgarh",
+          "district": "Baloda bazar",
+          "block_name": "kasdol",
+          "uid": "5_46804"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Kolar",
+          "block_name": "mulbagal",
+          "uid": "2_31875"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_30595"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_31603"
+        }
+      ]
+    },
+    "collectivization": {
+      "positive": [
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_30595"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_31603"
+        },
+        {
+          "state": "Jharkhand",
+          "district": "Gumla",
+          "block_name": "chainpur",
+          "uid": "7_1281"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Gujarat",
+          "district": "Mahisagar",
+          "block_name": "kadana",
+          "uid": "23_15108"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "niwas",
+          "uid": "15_32041"
+        },
+        {
+          "state": "Odisha",
+          "district": "Koraput",
+          "block_name": "nandapur",
+          "uid": "4_71265"
+        },
+        {
+          "state": "Odisha",
+          "district": "Baragarh",
+          "block_name": "pikmal",
+          "uid": "5_60634"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Udaipur",
+          "block_name": "gogunda",
+          "uid": "9_68"
+        },
+        {
+          "state": "Odisha",
+          "district": "Keonjhar",
+          "block_name": "keonjhar",
+          "uid": "7_25388"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Mandla",
+          "block_name": "bichhiya",
+          "uid": "15_44884"
+        },
+        {
+          "state": "Chhatisgarh",
+          "district": "Baloda bazar",
+          "block_name": "kasdol",
+          "uid": "5_46804"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Kolar",
+          "block_name": "mulbagal",
+          "uid": "2_31875"
+        }
+      ]
+    }
+  },
+  "livestock": {
+    "livestock_decline": {
+      "positive": [
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Bhilwara",
+          "block_name": "karera",
+          "uid": "12_61845"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Chittaurgarh",
+          "block_name": "begun",
+          "uid": "12_104029"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Raichur",
+          "block_name": "mudgal",
+          "uid": "18_24160"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Jhalawar",
+          "block_name": "asnawar",
+          "uid": "12_31793"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_127941"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_86206"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        }
+      ],
+      "negative": [
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_116124"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_133116"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_88530"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_85222"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        }
+      ]
+    },
+    "water_scarcity": {
+      "positive": [
+        {
+          "state": "Karnataka",
+          "district": "Mandya",
+          "block_name": "maddur",
+          "uid": "1_34623"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        }
+      ],
+      "negative": [
+        {
+          "state": "West Bengal",
+          "district": "Bankura",
+          "block_name": "bankura",
+          "uid": "12_374565"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Bhilwara",
+          "block_name": "karera",
+          "uid": "12_61845"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Chittaurgarh",
+          "block_name": "begun",
+          "uid": "12_104029"
+        },
+        {
+          "state": "Karnataka",
+          "district": "Raichur",
+          "block_name": "mudgal",
+          "uid": "18_24160"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Jhalawar",
+          "block_name": "asnawar",
+          "uid": "12_31793"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        }
+      ]
+    }
+  },
+  "fishery": {
+    "fishery": {
+      "positive": [
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        }
+      ],
+      "negative": [
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        }
+      ]
+    }
+  },
+  "waterbodies": {
+    "siltation": {
+      "positive": [
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_130250"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "karauli",
+          "uid": "12_83677"
+        },
+        {
+          "state": "Rajasthan",
+          "district": "Karauli",
+          "block_name": "sapotra",
+          "uid": "12_108167"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_116124"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_127941"
+        },
+        {
+          "block_name": "jatara",
+          "uid": "12_133116"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_85222"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        }
+      ],
+      "negative": [
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_88530"
+        },
+        {
+          "block_name": "amrabad",
+          "uid": "18_86206"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        }
+      ]
+    }
+  },
+  "agroforestry": {
+    "agroforestry": {
+      "positive": [
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        }
+      ],
+      "negative": [
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        }
+      ]
+    }
+  },
+  "socio-economic-health": {
+    "health": {
+      "positive": [
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        }
+      ],
+      "negative": [
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        }
+      ]
+    }
+  },
+  "socio-economic-caste": {
+    "caste": {
+      "positive": [
+        {
+          "state": "Odisha",
+          "district": "Baragarh",
+          "block_name": "pikmal",
+          "uid": "5_60634"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Tikamgarh",
+          "block_name": "jatara",
+          "uid": "12_135895"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "district": "Chhatarpur",
+          "block_name": "bijawar",
+          "uid": "12_168639"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_365734"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_81614"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_25719"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_28894"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_30805"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_25204"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_57518"
+        },
+        {
+          "block_name": "begun",
+          "uid": "12_41786"
+        },
+        {
+          "block_name": "mudgal",
+          "uid": "18_27859"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_4335"
+        },
+        {
+          "block_name": "sundargarh",
+          "uid": "5_6378"
+        },
+        {
+          "block_name": "bero",
+          "uid": "7_5763"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20473"
+        },
+        {
+          "block_name": "gogunda",
+          "uid": "9_108"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_30915"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_31449"
+        },
+        {
+          "block_name": "nandapur",
+          "uid": "22_25038"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_21731"
+        },
+        {
+          "block_name": "jawhar",
+          "uid": "25_24044"
+        }
+      ],
+      "negative": [
+        {
+          "block_name": "bankura",
+          "uid": "12_376611"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_2258"
+        },
+        {
+          "block_name": "maddur",
+          "uid": "1_29019"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_161306"
+        },
+        {
+          "block_name": "mau",
+          "uid": "12_162689"
+        },
+        {
+          "block_name": "bankura",
+          "uid": "12_371912"
+        },
+        {
+          "block_name": "kalamnuri",
+          "uid": "4_122139"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_12768"
+        },
+        {
+          "block_name": "vilattikulam",
+          "uid": "2_8976"
+        },
+        {
+          "block_name": "aruppukkottai",
+          "uid": "2_8520"
+        },
+        {
+          "block_name": "chainpur",
+          "uid": "7_4313"
+        },
+        {
+          "block_name": "keonjhar",
+          "uid": "7_20739"
+        },
+        {
+          "block_name": "baytoo",
+          "uid": "14_30333"
+        }
+      ]
+    }
+  }
+}

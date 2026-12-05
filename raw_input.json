@@ -1,0 +1,423 @@
+{
+  "agriculture": {
+    "groundwater": [
+      {
+        "state": "Maharashtra",
+        "district":"Palghar",
+        "block_name": "jawhar",
+        "uid": "25_19554"
+      }
+    ],
+    "drought": [
+      {
+        "state": "Maharashtra",
+        "district": "Yavatmal",
+        "block_name": "ghatanji",
+        "uid": "4_102533"
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Hingoli",
+        "block_name": "kalamnuri",
+        "uid": "4_110551"
+      },
+      {
+        "state": "Maharashtra",
+        "district": "Beed",
+        "block_name": "ashti",
+        "uid": "18_70995"
+      },
+      {
+        "state":"Maharashtra",
+        "district":"Ahmadnagar",
+        "block_name": "parner",
+        "uid": "18_109626"
+      },
+      {
+        "state": "Madhya Pradesh",
+        "district": "Tikamgarh",
+        "block_name": "jatara",
+        "uid": "12_130250"
+      },
+      {
+        "state": "Tamil Nadu",
+        "district": "Tuticorin",
+        "block_name": "vilattikulam",
+        "uid": "2_15086"
+      }
+    ],
+    "rainfed_risk": [
+      {
+        "state": "Uttar Pradesh",
+        "district": "Chitrakoot",
+        "block_name": "mau",
+        "uid": "12_151409"
+      },
+      {
+        "state":"Tamil Nadu",
+        "district":"Tuticorin",
+        "block_name": "vilattikulam",
+        "uid": "2_15086"
+      },
+      {
+        "state":"Tamil Nadu",
+        "district":"Virudhunagar",
+        "block_name": "aruppukkottai",
+        "uid": "2_14342"
+      },
+      {
+        "state":"Jharkhand",
+        "district":"Ranchi",
+        "block_name": "bero",
+        "uid": "7_5618"
+      },
+      {
+        "state":"Rajasthan",
+        "district":"Udaipur",
+        "block_name": "girwa",
+        "uid": "23_17585"
+      }
+    ],
+    "irrigation": [
+      {
+        "state":"Karnataka",
+        "district":"Mandya",
+        "block_name": "maddur",
+        "uid": "1_34623"
+      },
+      {
+        "state":"Uttar Pradesh",
+        "district":"Chitrakoot",
+        "block_name": "mau",
+        "uid": "12_151409"
+      },
+      {
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_35924"
+      },
+      {
+        "state":"Madhya Pradesh",
+        "district":"Tikamgarh",
+        "block_name": "jatara",
+        "uid": "12_135895"
+      },
+      {
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_44884"
+      },
+      {
+        "state":"Madhya Pradesh",
+        "district":"Jabalpur",
+        "block_name": "sihora",
+        "uid": "15_33653"
+      }
+    ],
+    "low_yield": [
+      {
+        "state":"Andhra Pradesh",
+        "district":"Vizianagaram",
+        "block_name": "kurupam",
+        "uid": "22_26173"
+      },
+      {
+        "state":"Gujarat",
+        "district":"Mahisagar",
+        "block_name": "kadana",
+        "uid": "23_6019"
+      },
+      {
+        "state":"Rajasthan",
+        "district":"Karauli",
+        "block_name": "sapotra",
+        "uid": "12_108167"
+      },
+      {
+        "state":"Madhya Pradesh",
+        "district":"Chhatarpur",
+        "block_name": "bijawar",
+        "uid": "12_168639"
+      },
+      {
+        "state":"Rajasthan",
+        "district":"Karauli",
+        "block_name": "sapotra",
+        "uid": "12_107354"
+      },
+      {
+        "state":"West Bengal",
+        "district":"Bankura",
+        "block_name": "bankura",
+        "uid": "12_374565"
+      },
+      {
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_32886"
+      }
+    ],
+    "soil_degradation": [
+      {
+        "state":"Andhra Pradesh",
+        "district":"Vizianagaram",
+        "block_name": "kurupam",
+        "uid": "22_26173"
+      },
+      {
+        "state":"Madhya Pradesh",
+        "district":"Tikamgarh",
+        "block_name": "jatara",
+        "uid": "12_135895"
+      },
+      {
+        "state":"Rajasthan",
+        "district":"Karauli",
+        "block_name": "sapotra",
+        "uid": "12_108167"
+      },
+      {
+        "state":"Gujarat",
+        "district":"Mahisagar",
+        "block_name": "kadana",
+        "uid": "23_6019"
+      },
+      {
+        "state":"Jharkhand",
+        "district":"Ranchi",
+        "block_name": "bero", 
+        "uid": "7_5618"
+      }
+    ]
+  },
+  "ntfp": {
+    "wildlife": [
+    ],
+    "forest_degradation": [
+      {	
+        "state":"Gujarat",
+        "district":"Mahisagar",
+        "block_name": "kadana",
+        "uid": "23_15108"
+      },	
+      {
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "niwas",
+        "uid": "15_32041"
+      },	
+      {	
+        "state":"Odisha",
+        "district":"Koraput",
+        "block_name": "nandapur",
+        "uid": "4_71265"
+      },	
+      {	
+        "state":"Odisha",
+        "district":"Baragarh",
+        "block_name": "pikmal",
+        "uid": "5_60634"
+      },	
+      {	
+        "state":"Rajasthan",
+        "district":"Udaipur",
+        "block_name": "gogunda",
+        "uid": "9_68"
+      },	
+      {	
+        "state":"Jharkhand",
+        "district":"Gumla",
+        "block_name": "chainpur",
+        "uid": "7_1281"
+      },	
+      {	
+        "state":"Odisha",
+        "district":"Keonjhar",
+        "block_name": "keonjhar",
+        "uid": "7_25388"
+      },	
+      {	
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_44884"
+      }
+    ],
+    "encroachment": [
+      {	
+        "state":"Chhatisgarh",
+        "district":"Baloda bazar",
+        "block_name": "kasdol",
+        "uid": "5_46804"
+      },	
+      {
+        "state":"Rajasthan",
+        "district":"Udaipur",
+        "block_name": "gogunda",
+        "uid": "9_68"
+      },	
+      {	
+        "state":"Karnataka",
+        "district":"Kolar",
+        "block_name": "mulbagal",
+        "uid": "2_31875"
+      },	
+      {	
+        "state":"Odisha",
+        "district":"Keonjhar",
+        "block_name": "keonjhar",
+        "uid": "7_25388"
+      },	
+      {	
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_30595"
+      },	
+      {		
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_30595"
+      },	
+      {		
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_31603"
+      }
+    ],
+    "forest_fire": [
+      {	
+        "state":"Jharkhand",
+        "district":"Gumla",
+        "block_name": "chainpur",
+        "uid": "7_1281"
+      }
+    ],
+    "collectivization": [
+      {		
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_30595"
+      },	
+      {	
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_31603"
+      },	
+      {		
+        "state":"Madhya Pradesh",
+        "district":"Mandla",
+        "block_name": "bichhiya",
+        "uid": "15_30595"
+      },
+      {	
+        "state":"Jharkhand",
+        "district":"Gumla",
+        "block_name": "chainpur",
+        "uid": "7_1281"
+      }
+    ]
+  },
+  "livestock":{
+    "livestock_decline": [
+        {
+        "state":"West Bengal",
+        "district":"Bankura",
+        "block_name": "bankura",
+        "uid": "12_374565"
+        },
+        {
+        "state":"Rajasthan",
+        "district":"Bhilwara",
+        "block_name": "karera",
+        "uid": "12_61845"
+        },
+        {
+        "state":"Rajasthan",
+        "district":"Chittaurgarh",
+        "block_name": "begun",
+        "uid": "12_104029"
+        },
+        {
+        "state":"Karnataka",
+        "district":"Raichur",
+        "block_name": "mudgal",
+        "uid": "18_24160"
+        },
+        {
+        "state":"Rajasthan",
+        "district":"Jhalawar",
+        "block_name": "asnawar",
+        "uid": "12_31793"
+        }
+    ],
+    "water_scarcity":[
+        {
+            "state":"Karnataka",
+            "district":"Mandya",
+            "block_name": "maddur",
+            "uid": "1_34623"
+        }
+    ]
+  },
+  "fishery":{
+    "fishery":[]
+  },
+  "waterbodies":{
+    "siltation":[
+        {
+            "state":"Madhya Pradesh",
+            "district":"Tikamgarh",
+            "block_name": "jatara",
+            "uid": "12_130250"
+        },
+        {
+            "state":"Rajasthan",
+            "district":"Karauli",
+            "block_name": "karauli",
+            "uid": "12_83677"
+        },
+        {
+            "state":"Rajasthan",
+            "district":"Karauli",
+            "block_name": "sapotra",
+            "uid": "12_108167"
+        }
+    ]
+  },
+  "agroforestry":{
+    "agroforestry":[]
+  },
+  "socio-economic-health":{
+    "health":[]
+  },
+  "socio-economic-caste":{
+    "caste":[
+        {
+            "state":"Odisha",
+            "district":"Baragarh",
+            "block_name": "pikmal",
+            "uid": "5_60634"
+        },
+        {
+            "state":"Madhya Pradesh",
+            "district":"Tikamgarh",
+            "block_name": "jatara",
+            "uid": "12_135895"
+        },
+        {
+            "state":"Madhya Pradesh",
+            "district":"Chhatarpur",
+            "block_name": "bijawar",
+            "uid": "12_168639"
+        }
+    ]
+  }
+}
